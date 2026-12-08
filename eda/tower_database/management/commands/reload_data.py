@@ -69,7 +69,7 @@ class Command(BaseCommand):
 
     def add_arguments(self, parser):
         parser.add_argument("--file", help="Import from CSV, rather than collecting directly")
-        parser.add_argument("--real", help="Use real contact data! not fake")
+        parser.add_argument("--real", action='store_true', help="Use real contact data! not fake")
 
     def handle(self, *args, **options):
 
